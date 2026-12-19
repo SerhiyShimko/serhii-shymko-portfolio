@@ -8,5 +8,24 @@
   },
   "home": {
     "placeholder": "Головна"
+  },
+  "nav": {
+    "main": "Головна навігація",
+    "about": "Про мене",
+    "techStack": "Технології",
+    "projects": "Проєкти",
+    "contact": "Контакти",
+    "openMenu": "Відкрити меню",
+    "closeMenu": "Закрити меню"
+  },
+  "header": {
+    "cta": "Написати мені",
+    "homeLabel": "Serhii Shymko — на головну",
+    "skipToContent": "Перейти до контенту"
+  },
+  "footer": {
+    "caption": "Давайте на зв'язку",
+    "socials": "Соціальні мережі",
+    "copyright": "© {{year}} Serhii Shymko. Усі права захищено."
   }
 }

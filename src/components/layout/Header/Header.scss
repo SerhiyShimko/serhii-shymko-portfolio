@@ -1,0 +1,192 @@
+@use "sass:color";
+@use "../../../styles/abstracts" as *;
+
+$header-offset: 12px;
+$header-bar-height: 64px;
+
+.header {
+  @include container;
+
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding-top: $header-offset;
+  transition: transform $transition-base;
+
+  &--hidden {
+    transform: translateY(-100%);
+  }
+
+  &__bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: $header-bar-height;
+    padding: 8px 12px 8px 16px;
+    border: $border-width solid $color-border;
+    border-radius: $radius-lg;
+    background-color: color.change($color-background, $alpha: 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    @include up(lg) {
+      padding-inline: 20px;
+    }
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__logo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: $radius-sm;
+    background-color: $color-primary;
+  }
+
+  &__logo-text {
+    font-size: $font-size-h5;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-h5;
+    letter-spacing: $letter-spacing-h5;
+  }
+
+  &__burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: $border-width solid $color-border;
+    border-radius: $radius-pill;
+    color: $color-primary;
+    transition: color $transition-base;
+
+    @media (hover: hover) {
+      &:hover {
+        color: $color-gray-80;
+      }
+    }
+
+    @include up(lg) {
+      display: none;
+    }
+
+    &[aria-expanded="true"] .header__burger-line {
+      &:nth-child(1) {
+        transform: translateY(5px) rotate(45deg);
+      }
+
+      &:nth-child(2) {
+        opacity: 0;
+      }
+
+      &:nth-child(3) {
+        transform: translateY(-5px) rotate(-45deg);
+      }
+    }
+  }
+
+  &__burger-line {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition:
+      transform $transition-base,
+      opacity $transition-base;
+  }
+
+  &__menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border: $border-width solid $color-border;
+    border-radius: $radius-lg;
+    background-color: $color-background;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+
+    &--open {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+
+      transition:
+        opacity $transition-base,
+        transform $transition-base,
+        visibility $transition-base;
+    }
+
+    @include up(lg) {
+      position: static;
+      flex: 1;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      transition: none;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @include up(lg) {
+      flex-direction: row;
+    }
+  }
+
+  &__link {
+    display: block;
+    padding: 8px 12px;
+    border-radius: $radius-pill;
+    font-size: $font-size-body;
+    font-weight: $font-weight-caption-secondary;
+    line-height: $line-height-caption-secondary;
+    color: $color-text-secondary;
+    transition:
+      color $transition-base,
+      background-color $transition-base;
+
+    @include up(lg) {
+      font-size: $font-size-caption-secondary;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        color: $color-text-primary;
+        background-color: $color-gray-10;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+  &__language-switcher {
+    height: 100%;
+  }
+}

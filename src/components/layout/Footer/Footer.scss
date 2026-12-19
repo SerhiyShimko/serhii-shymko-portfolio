@@ -1,0 +1,44 @@
+@use "../../../styles/abstracts" as *;
+
+.footer {
+  @include container;
+
+  padding-block: 64px 24px;
+
+  &__panel {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    border: $border-width solid $color-border;
+    border-radius: $radius-lg;
+
+    @include up(md) {
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+    }
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+
+    @include up(md) {
+      flex-direction: row;
+    }
+  }
+
+  &__copyright {
+    margin-top: 16px;
+    text-align: center;
+    font-size: $font-size-caption-third;
+    font-weight: $font-weight-caption-third;
+    line-height: $line-height-caption-third;
+    color: $color-text-muted;
+  }
+}
