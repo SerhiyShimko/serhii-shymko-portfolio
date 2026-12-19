@@ -1,0 +1,56 @@
+// ======================================================
+// Brand colors
+// ======================================================
+
+$color-background: #f3eee3; // Cream
+
+$color-primary: #111111; // Ink Black
+
+$color-accent: #d9541e; // Burnt Orange
+$color-accent-hover: #bf4616;
+$color-accent-soft: #f6dccd;
+
+// ======================================================
+// Gray scale (теплі, підлаштовані під Cream)
+// ======================================================
+
+$color-gray-100: #1c1b19;
+$color-gray-80: #3f3d39;
+$color-gray-60: #6b6860;
+$color-gray-40: #97938a;
+$color-gray-20: #c8c3b7;
+$color-gray-10: #e3ddd0;
+$color-gray-0: #faf8f4;
+
+// ======================================================
+// Status colors
+// ======================================================
+
+$color-error: #c9302c;
+$color-process: #2a6da7;
+$color-warning: #e0a800;
+$color-success: #2f8f5b;
+
+// ======================================================
+// Base
+// ======================================================
+
+$color-white: #ffffff;
+
+// ======================================================
+// Semantic colors
+// ======================================================
+
+$color-text-primary: $color-primary;
+$color-text-secondary: $color-gray-60;
+$color-text-muted: $color-gray-40;
+$color-text-inverse: $color-background;
+$color-text-accent: $color-accent;
+
+$color-border: $color-gray-20;
+$color-divider: $color-gray-20;
+
+$color-surface: $color-background;
+$color-surface-muted: $color-gray-10;
+$color-surface-raised: $color-white;
+$color-surface-inverse: $color-primary;
