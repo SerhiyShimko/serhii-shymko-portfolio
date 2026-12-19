@@ -1,0 +1,90 @@
+@use '../abstracts' as *;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-family-primary;
+  font-size: $font-size-body;
+  font-weight: $font-weight-body;
+  line-height: $line-height-body;
+  letter-spacing: $letter-spacing-body;
+  color: $color-text-primary;
+  background-color: $color-background;
+}
+
+h1 {
+  font-size: $font-size-h1-mobile;
+  font-weight: $font-weight-h1;
+  line-height: $line-height-h1;
+  letter-spacing: $letter-spacing-h1;
+
+  @include up(lg) {
+    font-size: $font-size-h1;
+  }
+}
+
+h2 {
+  font-size: $font-size-h2-mobile;
+  font-weight: $font-weight-h2;
+  line-height: $line-height-h2;
+  letter-spacing: $letter-spacing-h2;
+
+  @include up(lg) {
+    font-size: $font-size-h2;
+  }
+}
+
+h3 {
+  font-size: $font-size-h3-mobile;
+  font-weight: $font-weight-h3;
+  line-height: $line-height-h3;
+  letter-spacing: $letter-spacing-h3;
+
+  @include up(lg) {
+    font-size: $font-size-h3;
+  }
+}
+
+h4 {
+  font-size: $font-size-h4;
+  font-weight: $font-weight-h4;
+  line-height: $line-height-h4;
+  letter-spacing: $letter-spacing-h4;
+}
+
+h5 {
+  font-size: $font-size-h5;
+  font-weight: $font-weight-h5;
+  line-height: $line-height-h5;
+  letter-spacing: $letter-spacing-h5;
+}
+
+:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: $color-text-primary;
+  background-color: $color-accent-soft;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

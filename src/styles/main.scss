@@ -1,4 +1,7 @@
 @use './abstracts' as a;
+@use 'abstracts/fonts';
+@use 'base/reset';
+@use 'base/global';
 
 body {
   margin: 0;
