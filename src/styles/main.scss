@@ -1,0 +1,10 @@
+@use './abstracts' as a;
+
+body {
+  margin: 0;
+  font-family: a.$font-family-primary;
+  font-size: a.$font-size-body;
+  line-height: a.$line-height-body;
+  background-color: a.$color-background;
+  color: a.$color-text-primary;
+}
