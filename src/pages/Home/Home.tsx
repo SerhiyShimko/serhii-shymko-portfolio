@@ -1,3 +1,7 @@
+import { useTranslation } from 'react-i18next'
+
 export const Home = () => {
-  return <div>Home</div>
+  const { t } = useTranslation()
+
+  return <div>{t('home.placeholder')}</div>
 }
