@@ -1,6 +1,10 @@
 {
   "common": {
-    "language": "Language"
+    "language": "Language",
+    "languages": {
+      "en": "English",
+      "uk": "Ukrainian"
+    }
   },
   "home": {
     "placeholder": "Home"

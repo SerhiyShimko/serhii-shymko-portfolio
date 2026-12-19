@@ -1,6 +1,10 @@
 {
   "common": {
-    "language": "Мова"
+    "language": "Мова",
+    "languages": {
+      "en": "English",
+      "uk": "Українська"
+    }
   },
   "home": {
     "placeholder": "Головна"
