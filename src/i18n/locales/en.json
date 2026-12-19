@@ -8,5 +8,24 @@
   },
   "home": {
     "placeholder": "Home"
+  },
+  "nav": {
+    "main": "Main navigation",
+    "about": "About",
+    "techStack": "Tech Stack",
+    "projects": "Projects",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "header": {
+    "cta": "Contact me",
+    "homeLabel": "Serhii Shymko — home",
+    "skipToContent": "Skip to content"
+  },
+  "footer": {
+    "caption": "Let's connect",
+    "socials": "Social links",
+    "copyright": "© {{year}} Serhii Shymko. All rights reserved."
   }
 }

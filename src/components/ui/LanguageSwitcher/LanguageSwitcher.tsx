@@ -1,27 +1,34 @@
-import type { CSSProperties } from 'react'
-import { useTranslation } from 'react-i18next'
+import type { CSSProperties } from "react";
+import { useTranslation } from "react-i18next";
 
-import { SUPPORTED_LANGUAGES, type Language } from '../../../i18n'
+import { SUPPORTED_LANGUAGES, type Language } from "../../../i18n";
 
-import './LanguageSwitcher.scss'
+import "./LanguageSwitcher.scss";
+import { cn } from "../../../utils/cn";
 
-export const LanguageSwitcher = () => {
-  const { i18n, t } = useTranslation()
+type Props = {
+  className: string;
+};
+
+export const LanguageSwitcher = ({ className }: Props) => {
+  const { i18n, t } = useTranslation();
 
   const activeIndex = Math.max(
     0,
     SUPPORTED_LANGUAGES.indexOf(i18n.resolvedLanguage as Language),
-  )
+  );
+
+  const fullClassName = cn("language-switcher", className);
 
   return (
     <div
-      className="language-switcher"
+      className={fullClassName}
       role="group"
-      aria-label={t('common.language')}
+      aria-label={t("common.language")}
       style={
         {
-          '--count': SUPPORTED_LANGUAGES.length,
-          '--index': activeIndex,
+          "--count": SUPPORTED_LANGUAGES.length,
+          "--index": activeIndex,
         } as CSSProperties
       }
     >
@@ -41,5 +48,5 @@ export const LanguageSwitcher = () => {
         </button>
       ))}
     </div>
-  )
-}
+  );
+};
