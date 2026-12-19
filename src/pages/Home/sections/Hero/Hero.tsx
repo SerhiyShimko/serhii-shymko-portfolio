@@ -5,6 +5,7 @@ import "./Hero.scss";
 import { Section } from "../../../../components/ui/Section";
 import { Button } from "../../../../components/ui/Button";
 import { CV_URL } from "../../../../data/profile";
+import { HeroAccent } from "./HeroAccent";
 
 export const Hero = () => {
   const { t } = useTranslation();
@@ -21,7 +22,7 @@ export const Hero = () => {
           <h1 className="hero__title">
             <Trans
               i18nKey="hero.title"
-              components={{ accent: <span className="hero__accent" /> }}
+              components={{ accent: <HeroAccent /> }}
             />
           </h1>
 
