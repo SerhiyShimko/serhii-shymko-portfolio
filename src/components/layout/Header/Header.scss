@@ -1,9 +1,6 @@
 @use "sass:color";
 @use "../../../styles/abstracts" as *;
 
-$header-offset: 12px;
-$header-bar-height: 64px;
-
 .header {
   @include container;
 
