@@ -18,7 +18,7 @@ $font-weight-extrabold: 800;
 // ======================================================
 
 $font-size-h1: 75px;
-$line-height-h1: 1.4;
+$line-height-h1: 1.1;
 $letter-spacing-h1: -0.04em;
 $font-weight-h1: $font-weight-semibold;
 
@@ -91,3 +91,11 @@ $font-size-button-small: 13px;
 $line-height-button-small: 1.15;
 $letter-spacing-button-small: 0;
 $font-weight-button-small: $font-weight-bold;
+
+// ======================================================
+// Mobile heading sizes
+// ======================================================
+
+$font-size-h1-mobile: 40px;
+$font-size-h2-mobile: 34px;
+$font-size-h3-mobile: 28px;

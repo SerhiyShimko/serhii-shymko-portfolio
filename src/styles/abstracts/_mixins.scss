@@ -1,4 +1,5 @@
 @use 'sass:map';
+@use 'layout' as *;
 
 $breakpoints: (
   sm: 480px,
@@ -16,4 +17,15 @@ $breakpoints: (
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+@mixin container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin-inline: auto;
+  padding-inline: $container-padding-mobile;
+
+  @include up(lg) {
+    padding-inline: $container-padding-desktop;
+  }
 }
