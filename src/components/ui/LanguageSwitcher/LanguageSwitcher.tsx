@@ -7,7 +7,7 @@ import "./LanguageSwitcher.scss";
 import { cn } from "../../../utils/cn";
 
 type Props = {
-  className: string;
+  className?: string;
 };
 
 export const LanguageSwitcher = ({ className }: Props) => {

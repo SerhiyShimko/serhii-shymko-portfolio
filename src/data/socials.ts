@@ -14,7 +14,7 @@ export const SOCIAL_LINKS = [
   {
     id: 'telegram',
     label: 'Telegram',
-    href: 'https://t.me/@sergiynow',
+    href: 'https://t.me/sergiynow',
     external: true,
   },
   {
