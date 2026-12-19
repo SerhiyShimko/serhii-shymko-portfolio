@@ -8,6 +8,7 @@ import { CV_URL } from "../../../../data/profile";
 import { HeroAccent } from "./HeroAccent";
 
 import "./Hero.scss";
+import { HeroCard } from "./HeroCard";
 
 const container: Variants = {
   hidden: {},
@@ -66,6 +67,14 @@ export const Hero = () => {
               {t("hero.downloadCv")}
             </Button>
           </motion.div>
+        </motion.div>
+        <motion.div
+          className="hero__visual"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
+        >
+          <HeroCard />
         </motion.div>
       </div>
     </Section>
