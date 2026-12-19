@@ -1,4 +1,4 @@
-@use '../../../styles/abstracts' as *;
+@use "../../../styles/abstracts" as *;
 
 .button {
   display: flex;
@@ -17,11 +17,10 @@
 
   &:active {
     transform: scale(0.98);
-    transform: translateY(2px);
   }
 
   &:disabled,
-  &[aria-disabled='true'] {
+  &[aria-disabled="true"] {
     opacity: 0.7;
     cursor: not-allowed;
     pointer-events: none;
@@ -34,6 +33,19 @@
     @media (hover: hover) {
       &:hover {
         background-color: $color-gray-80;
+      }
+    }
+  }
+
+  &--outlined {
+    color: $color-text-primary;
+    background-color: transparent;
+    border-color: $color-primary;
+
+    @media (hover: hover) {
+      &:hover {
+        color: $color-text-inverse;
+        background-color: $color-primary;
       }
     }
   }
