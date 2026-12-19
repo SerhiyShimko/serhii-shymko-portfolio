@@ -1,0 +1,51 @@
+@use '../../../styles/abstracts' as *;
+
+$switcher-padding: 2px;
+$switcher-gap: 2px;
+
+.language-switcher {
+  position: relative;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: $switcher-gap;
+  padding: $switcher-padding;
+  border: $border-width solid $color-border;
+  border-radius: $radius-pill;
+
+  &__block {
+    position: absolute;
+    top: $switcher-padding;
+    bottom: $switcher-padding;
+    left: $switcher-padding;
+    width: calc(
+      (100% - #{$switcher-padding * 2} - (var(--count) - 1) * #{$switcher-gap}) / var(--count)
+    );
+    border-radius: $radius-pill;
+    background-color: $color-primary;
+    transform: translateX(calc(var(--index) * (100% + #{$switcher-gap})));
+    transition: transform $transition-base;
+  }
+
+  &__option {
+    position: relative;
+    z-index: 1;
+    padding: 4px 10px;
+    border-radius: $radius-pill;
+    font-size: $font-size-caption-primary;
+    font-weight: $font-weight-caption-primary;
+    line-height: $line-height-caption-primary;
+    color: $color-text-secondary;
+    transition: color $transition-base;
+
+    &[aria-pressed='true'] {
+      color: $color-text-inverse;
+    }
+
+    @media (hover: hover) {
+      &:not([aria-pressed='true']):hover {
+        color: $color-text-primary;
+      }
+    }
+  }
+}

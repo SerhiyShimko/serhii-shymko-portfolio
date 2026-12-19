@@ -1,0 +1,74 @@
+@use '../../../styles/abstracts' as *;
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: $border-width solid transparent;
+  border-radius: $radius-pill;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color $transition-base,
+    color $transition-base,
+    transform $transition-base;
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    opacity: 0.7;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  &--primary {
+    color: $color-text-inverse;
+    background-color: $color-primary;
+
+    @media (hover: hover) {
+      &:hover {
+        background-color: $color-gray-80;
+      }
+    }
+  }
+
+  &--ghost {
+    color: $color-text-primary;
+    background-color: transparent;
+
+    @media (hover: hover) {
+      &:hover {
+        background-color: $color-gray-10;
+      }
+    }
+  }
+
+  &--large {
+    padding: 14px 28px;
+    font-size: $font-size-button-large;
+    font-weight: $font-weight-button-large;
+    line-height: $line-height-button-large;
+    letter-spacing: $letter-spacing-button-large;
+  }
+
+  &--medium {
+    padding: 10px 20px;
+    font-size: $font-size-button-medium;
+    font-weight: $font-weight-button-medium;
+    line-height: $line-height-button-medium;
+    letter-spacing: $letter-spacing-button-medium;
+  }
+
+  &--small {
+    padding: 8px 14px;
+    font-size: $font-size-button-small;
+    font-weight: $font-weight-button-small;
+    line-height: $line-height-button-small;
+    letter-spacing: $letter-spacing-button-small;
+  }
+}
