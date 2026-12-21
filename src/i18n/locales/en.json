@@ -23,6 +23,20 @@
     "homeLabel": "Serhii Shymko — home",
     "skipToContent": "Skip to content"
   },
+  "hero": {
+    "status": "Open to work",
+    "title": "Junior Frontend Developer who builds interfaces with <accent>users</accent> in mind",
+    "description": "I'm Serhii from Vinnytsia, Ukraine. In over a year of frontend I've built five projects, including a three-month team project and a game I wrote entirely on my own. I'm also in my third year of psychology, which helps me design for how people actually perceive colour, motion and text.",
+    "viewProjects": "View projects",
+    "downloadCv": "Download CV",
+    "photoAlt": "Portrait of Serhii Shymko",
+    "stats": {
+      "projects": "Projects",
+      "experience": "Years in frontend",
+      "english": "English",
+      "age": "Age"
+    }
+  },
   "footer": {
     "caption": "Let's connect",
     "socials": "Social links",

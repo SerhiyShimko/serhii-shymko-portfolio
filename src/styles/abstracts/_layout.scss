@@ -5,3 +5,11 @@
 $container-max-width: 1200px;
 $container-padding-mobile: 16px;
 $container-padding-desktop: 40px;
+
+// ======================================================
+// Header (used for hero height and scroll offset)
+// ======================================================
+
+$header-offset: 12px;
+$header-bar-height: 64px;
+$header-height: $header-offset + $header-bar-height;

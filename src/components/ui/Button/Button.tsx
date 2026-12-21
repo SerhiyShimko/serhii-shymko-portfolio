@@ -5,7 +5,7 @@ import { cn } from "../../../utils/cn";
 import "./Button.scss";
 import { Link } from "react-router-dom";
 
-type Variant = "primary" | "ghost";
+type Variant = "primary" | "outlined" | "ghost";
 type Size = "large" | "medium" | "small";
 
 type OwnProps = {
@@ -45,7 +45,7 @@ export const Button = (props: ButtonProps) => {
       href: string;
     };
 
-    if (href.startsWith("/")) {
+    if (href.startsWith("/") && anchorProps.download === undefined) {
       return (
         <Link to={href} className={classes} {...anchorProps}>
           {children}
