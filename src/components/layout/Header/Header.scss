@@ -10,10 +10,6 @@
   padding-top: $header-offset;
   transition: transform $transition-base;
 
-  &--hidden {
-    transform: translateY(-100%);
-  }
-
   &__bar {
     position: relative;
     display: flex;
@@ -24,7 +20,7 @@
     padding: 8px 12px 8px 16px;
     border: $border-width solid $color-border;
     border-radius: $radius-lg;
-    background-color: color.change($color-background, $alpha: 0.72);
+    background-color: color.change($color-background, $alpha: 0.82);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
 
@@ -181,9 +177,5 @@
     align-items: center;
     gap: 12px;
     justify-content: space-between;
-  }
-
-  &__language-switcher {
-    height: 100%;
   }
 }

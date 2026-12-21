@@ -10,6 +10,8 @@ import { LanguageSwitcher } from "../../ui/LanguageSwitcher";
 import "./Header.scss";
 import { BurgerMenu } from "../../ui/Icons";
 
+import LogoMark from '../../../assets/images/logo.jpg'
+
 export const Header = () => {
   const { t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -37,7 +39,7 @@ export const Header = () => {
           className="header__logo"
           aria-label={t("header.homeLabel")}
         >
-          <span className="header__logo-mark" aria-hidden="true" />
+          <img className="header__logo-mark" src={LogoMark} aria-hidden="true" alt="logo-mark" />
           <span className="header__logo-text">Shymko</span>
         </Link>
 

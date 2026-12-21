@@ -27,8 +27,8 @@ export const HeroCard = () => {
         <dl className="hero-card__stats">
           {HERO_STATS.map(({ id, value }) => (
             <div key={id} className="hero-card__stat">
-              <dt>{t(`hero.stats.${id}`)}</dt>
               <dd>{value}</dd>
+              <dt>{t(`hero.stats.${id}`)}</dt>
             </div>
           ))}
         </dl>
