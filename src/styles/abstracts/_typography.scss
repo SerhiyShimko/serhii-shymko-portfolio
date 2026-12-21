@@ -11,65 +11,66 @@ $font-family-primary: 'Manrope', Arial, sans-serif;
 $font-weight-medium: 500;
 $font-weight-semibold: 600;
 $font-weight-bold: 700;
-$font-weight-extrabold: 800;
 
 // ======================================================
 // Headings
 // ======================================================
 
-$font-size-h1: 75px;
+$font-size-h1: 72px;
 $line-height-h1: 1.1;
-$letter-spacing-h1: -0.04em;
+$letter-spacing-h1: -0.03em;
 $font-weight-h1: $font-weight-semibold;
 
-$font-size-h2: 55px;
-$line-height-h2: 1.05;
-$letter-spacing-h2: -0.04em;
+$font-size-h2: 56px;
+$line-height-h2: 1.1;
+$letter-spacing-h2: -0.03em;
 $font-weight-h2: $font-weight-semibold;
 
-$font-size-h3: 46px;
-$line-height-h3: 1.05;
-$letter-spacing-h3: -0.04em;
+$font-size-h3: 44px;
+$line-height-h3: 1.15;
+$letter-spacing-h3: -0.025em;
 $font-weight-h3: $font-weight-semibold;
 
-$font-size-h4: 24px;
+$font-size-h4: 32px;
 $line-height-h4: 1.2;
 $letter-spacing-h4: -0.02em;
-$font-weight-h4: $font-weight-extrabold;
+$font-weight-h4: $font-weight-bold;
 
-$font-size-h5: 20px;
-$line-height-h5: 1.2;
-$letter-spacing-h5: -0.02em;
-$font-weight-h5: $font-weight-extrabold;
+$font-size-h5: 24px;
+$line-height-h5: 1.25;
+$letter-spacing-h5: -0.015em;
+$font-weight-h5: $font-weight-bold;
 
 // ======================================================
 // Body
 // ======================================================
 
 $font-size-body: 16px;
-$line-height-body: 1.35;
-$letter-spacing-body: -0.02em;
-
+$line-height-body: 1.5;
+$letter-spacing-body: -0.01em;
+$font-weight-body: $font-weight-medium;
 $font-weight-body-semibold: $font-weight-semibold;
-$font-weight-body-extrabold: $font-weight-extrabold;
-$font-weight-body: $font-weight-semibold;
+$font-weight-body-bold: $font-weight-bold;
+
+$font-size-body-large: 18px;
+$line-height-body-large: 1.5;
 
 // ======================================================
 // Captions
 // ======================================================
 
 $font-size-caption-primary: 14px;
-$line-height-caption-primary: 1.2;
+$line-height-caption-primary: 1.25;
 $letter-spacing-caption-primary: 0;
 $font-weight-caption-primary: $font-weight-bold;
 
 $font-size-caption-secondary: 14px;
-$line-height-caption-secondary: 1.2;
+$line-height-caption-secondary: 1.3;
 $letter-spacing-caption-secondary: 0;
 $font-weight-caption-secondary: $font-weight-medium;
 
 $font-size-caption-third: 12px;
-$line-height-caption-third: 1.15;
+$line-height-caption-third: 1.25;
 $letter-spacing-caption-third: 0;
 $font-weight-caption-third: $font-weight-medium;
 
@@ -99,3 +100,4 @@ $font-weight-button-small: $font-weight-bold;
 $font-size-h1-mobile: 40px;
 $font-size-h2-mobile: 34px;
 $font-size-h3-mobile: 28px;
+$font-size-h4-mobile: 24px;
